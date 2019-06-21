@@ -1,0 +1,1 @@
+![](https://www.datasciencesociety.net/wp-content/uploads/2019/06/ecommerce-case.jpg)
