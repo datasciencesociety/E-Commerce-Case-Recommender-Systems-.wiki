@@ -1,9 +1,6 @@
 Welcome to the E-Commerce-Case-Recommender-Systems- wiki!
 
 General Info for the Project: 
-# E-Commerce-Case-Recommender-Systems-
-
-General Info
 
 ### Case: 
 https://www.kaggle.com/retailrocket/ecommerce-dataset
