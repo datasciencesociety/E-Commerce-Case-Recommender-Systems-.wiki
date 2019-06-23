@@ -47,8 +47,7 @@ All values in the “item_properties.csv” file excluding "categoryid" and "ava
 ![](https://github.com/datasciencesociety/E-Commerce-Case-Recommender-Systems-/blob/master/data%20set%20samples/item_prop.JPG)
 
 The category tree file has 1669 rows. Every row in the file specifies a child categoryId and the corresponding parent. 
-https://github.com/datasciencesociety/E-Commerce-Case-Recommender-Systems-/blob/master/data%20set%20samples/category%20tree.JPG
-
+![](https://github.com/datasciencesociety/E-Commerce-Case-Recommender-Systems-/blob/master/data%20set%20samples/category%20tree.JPG)
 For example:
 
 Line “100,200” means that categoryid=1 has parent with categoryid=200
