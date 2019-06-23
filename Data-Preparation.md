@@ -22,9 +22,13 @@ We created a workflow in KNIME using only two of the datasets (event.csv and ite
 To be added
 
 #### DataSet
-
+[Data Prep E-Commerce-Case in KNIME](https://github.com/datasciencesociety/E-Commerce-Case-Recommender-Systems-/tree/master/KNIME%20Data%20Prep)
 
 ### Data Prep with R
-To be added
+1. Merge all three datasets together by using week indicator derived all relevant datasets (events and items_ props)
+2. Preserve availability and category_id
+3. Look into key visualisations (data exploration) of merged datasets
 
 #### DataSet
+
+[E-Commerce-Case in R](https://github.com/datasciencesociety/E-Commerce-Case-Recommender-Systems-/blob/master/R/03.DataPrep.R)
