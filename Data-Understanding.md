@@ -4,10 +4,11 @@ _Reference: [Kaggle - Retailrocket recommender system dataset](https://www.kaggl
 
 The dataset consists of three files: a file with behaviour data (events.csv), a file with item properties (item_properties.сsv) and a file, which describes category tree (category_tree.сsv). The data has been collected from a real-world ecommerce website. It is raw data, i.e. without any content transformations, however, all values are hashed due to confidential issues. The purpose of publishing is to motivate researches in the field of recommender systems with implicit feedback.
 
-
 ## Data in Depth
 
-The behaviour data, i.e. events like clicks, add to carts, transactions, represent interactions that were collected over a period of 4.5 months. A visitor can make three types of events, namely “view”, “addtocart” or “transaction”. In total there are 2 756 101 events including 2 664 312 views, 69 332 add to carts and 22 457 transactions produced by 1 407 580 unique visitors. For about 90% of events corresponding properties can be found in the “item_properties.csv” file.
+The behaviour data, i.e. events like clicks, add to carts, transactions, represent interactions that were collected over a period of 4.5 months. A visitor can make three types of events, namely “view”, “addtocart” or “transaction”. In total there are **2 756 101 events** including 2 664 312 views, **69 332 add to carts** and **22 457 transactions** produced by **1 407 580 unique visitors**. For about 90% of events corresponding properties can be found in the “item_properties.csv” file.
+
+![](https://github.com/datasciencesociety/E-Commerce-Case-Recommender-Systems-/blob/master/data%20set%20samples/events.JPG)
 
 For example:
 
@@ -43,10 +44,16 @@ Item properties file contain timestamp column because all of them are time depen
 
 All values in the “item_properties.csv” file excluding "categoryid" and "available" properties were hashed. Value of the "categoryid" property contains item category identifier. Value of the "available" property contains availability of the item, i.e. 1 means the item was available, otherwise 0. All numerical values were marked with "n" char at the beginning, and have 3 digits precision after decimal point, e.g., "5" will become "n5.000", "-3.67584" will become "n-3.675". All words in text values were normalized (stemming procedure: https://en.wikipedia.org/wiki/Stemming) and hashed, numbers were processed as above, e.g. text "Hello world 2017!" will become "24214 44214 n2017.000"
 
-The category tree file has 1669 rows. Every row in the file specifies a child categoryId and the corresponding parent. For example:
+![](https://github.com/datasciencesociety/E-Commerce-Case-Recommender-Systems-/blob/master/data%20set%20samples/item_prop.JPG)
+
+The category tree file has 1669 rows. Every row in the file specifies a child categoryId and the corresponding parent. 
+https://github.com/datasciencesociety/E-Commerce-Case-Recommender-Systems-/blob/master/data%20set%20samples/category%20tree.JPG
+
+For example:
 
 Line “100,200” means that categoryid=1 has parent with categoryid=200
 Line “300,” means that categoryid hasn’t parent in the tree
+
 
 ## Acknowledgements
 Retail Rocket (retailrocket.io) helps web shoppers make better shopping decisions by providing personalized real-time recommendations through multiple channels with over 100MM unique monthly users and 1000+ retail partners over the world.
