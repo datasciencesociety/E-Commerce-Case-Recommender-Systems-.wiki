@@ -3,9 +3,9 @@
 
 [Repository](https://github.com/datasciencesociety/E-Commerce-Case-Recommender-Systems-)
 
-[Data Understanding](https://github.com/datasciencesociety/E-Commerce-Case-Recommender-Systems-/wiki/Business-Understanding)
+[Data Understanding](https://github.com/datasciencesociety/E-Commerce-Case-Recommender-Systems-/wiki/Data-Understanding)
 
-[Data Prep](https://github.com/datasciencesociety/E-Commerce-Case-Recommender-Systems-/wiki/Data-Understanding)
+[Data Prep](https://github.com/datasciencesociety/E-Commerce-Case-Recommender-Systems-/wiki/Data-Preparation)
 
 [Modeling](https://github.com/datasciencesociety/E-Commerce-Case-Recommender-Systems-/wiki/Modeling)
 
